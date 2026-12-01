@@ -1,0 +1,64 @@
+.transaction-item.has-actions {
+  grid-template-columns: minmax(0, 1fr) auto auto auto;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.action-btn {
+  padding: 7px 12px;
+  background: white;
+  border: 1px solid;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.action-btn.edit {
+  color: #1d4ed8;
+  border-color: #dbeafe;
+}
+
+.action-btn.edit:hover {
+  background: #eff6ff;
+}
+
+.action-btn.delete {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.action-btn.delete:hover {
+  background: #fef2f2;
+}
+
+@media (max-width: 600px) {
+  .transaction-item.has-actions {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 10px;
+  }
+
+  .transaction-item.has-actions .transaction-info {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .transaction-item.has-actions .transaction-amount {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .transaction-item.has-actions .category-badge {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .transaction-item.has-actions .transaction-actions {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
